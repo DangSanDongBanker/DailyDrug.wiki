@@ -3,7 +3,7 @@
 
 ## 문서
 ### WEB 디자인
-- 레이아웃 
+- [Figma 레이아웃](https://www.figma.com/file/W3YfChqGW2Oy5avMyX3iYf/Layout?type=design&node-id=20-219&mode=design&t=dYl8L3l7DBcwT9Iz-0)
 - 디자인 기획
 
 ### DB 테이블 
